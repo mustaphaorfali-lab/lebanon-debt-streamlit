@@ -31,3 +31,4 @@ streamlit run app.py
 - `app.py`: the app
 - `Lebanon_External_Debt.csv`: the PKGCube export (2,112 rows, 57 indicators, 1960 to 2022)
 - `requirements.txt`
+- `.streamlit/config.toml`: keeps the page in the light theme so the chart labels stay readable

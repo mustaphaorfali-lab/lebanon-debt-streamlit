@@ -127,7 +127,7 @@ fig.update_layout(
     title=dict(text=f"<b>External debt, {measured(choice)}</b>", x=0, font=dict(size=18, color=INK)))
 fig.update_xaxes(showgrid=False, linecolor=GRID, ticks="outside", tickcolor=GRID, dtick=1 if len(window) <= 6 else None)
 fig.update_yaxes(title=spec["unit"], gridcolor=GRID, zeroline=False, linecolor="rgba(0,0,0,0)")
-st.plotly_chart(fig, width="stretch")
+st.plotly_chart(fig, width="stretch", theme=None)
 
 # ------------------------------------------------------------------ chart 2
 end = int(window.index[-1]) if len(window) else hi
@@ -148,7 +148,7 @@ if avail:
         font=dict(family="Helvetica Neue, Arial, sans-serif", size=15, color=INK2),
         title=dict(text=f"<b>What the debt is made of, {end}</b>", x=0,
                    font=dict(size=18, color=INK)))
-    st.plotly_chart(fig2, width="stretch")
+    st.plotly_chart(fig2, width="stretch", theme=None)
     st.caption(
         "This breakdown is for the last year in your window, so moving the slider moves it through "
         "time. Some parts only show up once the World Bank starts reporting them: debt owed by banks "
